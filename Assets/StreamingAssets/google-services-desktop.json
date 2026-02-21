@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "876024380971",
+    "firebase_url": "https://fire-blast-d9d01-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "fire-blast-d9d01",
+    "storage_bucket": "fire-blast-d9d01.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:876024380971:android:a7791e1b7ceb63a7f0f46e",
+        "android_client_info": {
+          "package_name": "com.fireblast.firebasedb"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD558VmzoeGqUvGlVo7OYpGp-MoBhVMvdM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
